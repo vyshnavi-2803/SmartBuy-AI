@@ -1,13 +1,18 @@
 import { useEffect, useState, type ChangeEvent, type FormEvent } from 'react';
-import { Download, Plus, Trash2, Upload, X } from 'lucide-react';
+import { Download, Lock, Plus, RefreshCw, ShieldCheck, Trash2, Upload, X } from 'lucide-react';
 import type { Product, ProductCategory, ReviewAnalysis } from '../types.ts';
 import {
   addReviewApi,
   createProductApi,
   deleteProductApi,
+  fetchAuthStatus,
+  fetchPriceFeedStatus,
   getCatalogExportUrl,
   importCatalogApi,
+  refreshLivePricesApi,
   updateProductApi,
+  type AuthRoleStatus,
+  type PriceFeedStatus,
 } from '../lib/api.ts';
 import { formatINR } from '../lib/format.ts';
 
@@ -72,12 +77,41 @@ export function CatalogManagerModal({
   const [reviewTitle, setReviewTitle] = useState('');
   const [reviewBody, setReviewBody] = useState('');
   const [verifiedPurchase, setVerifiedPurchase] = useState(true);
+  const [authStatus, setAuthStatus] = useState<AuthRoleStatus>({
+    authenticated: false,
+    email: null,
+    isAdmin: false,
+  });
+  const [authLoading, setAuthLoading] = useState(false);
+  const [priceFeed, setPriceFeed] = useState<PriceFeedStatus | null>(null);
+  const [syncingPrices, setSyncingPrices] = useState(false);
 
   useEffect(() => {
     if (!open) return;
+    let active = true;
     setError(null);
     setSuccess(null);
     setTab(initialTab);
+    setAuthLoading(true);
+
+    void fetchAuthStatus()
+      .then((res) => {
+        if (active) setAuthStatus(res);
+      })
+      .catch(() => {
+        if (active) setAuthStatus({ authenticated: false, email: null, isAdmin: false });
+      })
+      .finally(() => {
+        if (active) setAuthLoading(false);
+      });
+
+    void fetchPriceFeedStatus()
+      .then((res) => {
+        if (active) setPriceFeed(res);
+      })
+      .catch(() => {
+        if (active) setPriceFeed(null);
+      });
 
     if (initialProductId) {
       setReviewProductId(initialProductId);
@@ -89,6 +123,10 @@ export function CatalogManagerModal({
       setEditingId('');
       setForm(DEFAULT_FORM);
     }
+
+    return () => {
+      active = false;
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open, initialTab, initialProductId]);
 
@@ -256,6 +294,24 @@ export function CatalogManagerModal({
     }
   };
 
+  const handleSyncPrices = async () => {
+    setSyncingPrices(true);
+    setError(null);
+    setSuccess(null);
+    try {
+      const res = await refreshLivePricesApi();
+      setPriceFeed(res.status);
+      setSuccess(`Synced ${res.syncedCount} product price record${res.syncedCount === 1 ? '' : 's'} from ${res.status.providerHost || 'external feed'}.`);
+      onCatalogChanged(`Synced ${res.syncedCount} external price records`);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Unable to sync external prices.');
+    } finally {
+      setSyncingPrices(false);
+    }
+  };
+
+  const canMutate = authStatus.isAdmin;
+
   return (
     <div
       className="fixed inset-0 z-50 bg-[#0F172A]/45 backdrop-blur-[2px] flex items-center justify-center p-4"
@@ -309,6 +365,36 @@ export function CatalogManagerModal({
         </div>
 
         <div className="flex-1 overflow-y-auto p-6 space-y-5">
+          {!authLoading && !authStatus.authenticated && (
+            <div className="p-3 rounded-lg bg-[#FFFBEB] border border-[#FDE68A] text-xs text-[#92400E] flex items-start gap-2.5">
+              <Lock className="w-4 h-4 shrink-0 mt-0.5 text-[#B45309]" />
+              <div>
+                <p className="font-semibold">Read-only access</p>
+                <p className="mt-0.5">
+                  Sign in with your admin Google account using the header button to save product, review, or catalog import changes. JSON export remains available to everyone.
+                </p>
+              </div>
+            </div>
+          )}
+          {!authLoading && authStatus.authenticated && !authStatus.isAdmin && (
+            <div className="p-3 rounded-lg bg-[#F8FAFC] border border-[#CBD5E1] text-xs text-[#334155] flex items-start gap-2.5">
+              <Lock className="w-4 h-4 shrink-0 mt-0.5 text-[#64748B]" />
+              <div>
+                <p className="font-semibold">Read-only catalog access</p>
+                <p className="mt-0.5">
+                  Signed in as <span className="font-medium">{authStatus.email}</span>. Only authorized admin accounts can modify catalog records. You can still download the JSON export.
+                </p>
+              </div>
+            </div>
+          )}
+          {!authLoading && authStatus.isAdmin && (
+            <div className="p-3 rounded-lg bg-[#F0FDFA] border border-[#99F6E4] text-xs text-[#0F766E] flex items-center gap-2">
+              <ShieldCheck className="w-4 h-4 shrink-0" />
+              <span>
+                Admin access verified for <span className="font-medium">{authStatus.email}</span>.
+              </span>
+            </div>
+          )}
           {error && (
             <div className="p-3 rounded-lg bg-[#FEF2F2] border border-[#FECACA] text-xs text-[#B91C1C]">
               {error}
@@ -348,8 +434,8 @@ export function CatalogManagerModal({
                   <button
                     type="button"
                     onClick={() => void handleDeleteProduct()}
-                    disabled={saving}
-                    className="px-3 py-1.5 text-xs font-medium text-[#B91C1C] border border-[#FECACA] hover:bg-[#FEF2F2] rounded-lg flex items-center gap-1 cursor-pointer"
+                    disabled={saving || !canMutate}
+                    className="px-3 py-1.5 text-xs font-medium text-[#B91C1C] border border-[#FECACA] hover:bg-[#FEF2F2] disabled:opacity-50 disabled:cursor-not-allowed rounded-lg flex items-center gap-1 cursor-pointer"
                   >
                     <Trash2 className="w-3.5 h-3.5" />
                     Delete Product
@@ -554,8 +640,8 @@ export function CatalogManagerModal({
                 </button>
                 <button
                   type="submit"
-                  disabled={saving}
-                  className="px-5 py-2 text-xs font-medium text-white bg-[#0F766E] hover:bg-[#115E59] disabled:opacity-50 rounded-lg flex items-center gap-1.5 cursor-pointer"
+                  disabled={saving || !canMutate}
+                  className="px-5 py-2 text-xs font-medium text-white bg-[#0F766E] hover:bg-[#115E59] disabled:opacity-50 disabled:cursor-not-allowed rounded-lg flex items-center gap-1.5 cursor-pointer"
                 >
                   <Plus className="w-3.5 h-3.5" />
                   {saving ? 'Saving...' : editingId ? 'Save Changes' : 'Add Product'}
@@ -648,8 +734,8 @@ export function CatalogManagerModal({
                 </button>
                 <button
                   type="submit"
-                  disabled={saving}
-                  className="px-5 py-2 text-xs font-medium text-white bg-[#0F766E] hover:bg-[#115E59] disabled:opacity-50 rounded-lg cursor-pointer"
+                  disabled={saving || !canMutate}
+                  className="px-5 py-2 text-xs font-medium text-white bg-[#0F766E] hover:bg-[#115E59] disabled:opacity-50 disabled:cursor-not-allowed rounded-lg cursor-pointer"
                 >
                   {saving ? 'Analyzing & Saving...' : 'Add Review & Re-analyze'}
                 </button>
@@ -679,16 +765,53 @@ export function CatalogManagerModal({
                 <p className="text-xs text-[#475569]">
                   Upload a validated SmartBuy catalog JSON file to replace the active catalog and automatically recompute all Value Scores and review analyses.
                 </p>
-                <label className="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-[#0F172A] bg-white border border-[#E2E8F0] hover:border-[#0F766E] rounded-lg cursor-pointer mt-1">
+                <label
+                  className={`inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-[#0F172A] bg-white border border-[#E2E8F0] rounded-lg mt-1 ${
+                    canMutate && !saving ? 'hover:border-[#0F766E] cursor-pointer' : 'opacity-50 cursor-not-allowed'
+                  }`}
+                >
                   <Upload className="w-4 h-4 text-[#0F766E]" />
                   <span>{saving ? 'Importing...' : 'Choose JSON File'}</span>
                   <input
                     type="file"
                     accept="application/json,.json"
+                    disabled={saving || !canMutate}
                     onChange={(e) => void handleImportFile(e)}
                     className="sr-only"
                   />
                 </label>
+              </div>
+
+              <div className="p-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-2">
+                <div className="flex items-center justify-between gap-2">
+                  <h3 className="font-display text-sm font-semibold text-[#0F172A]">External Price Feed Status</h3>
+                  <span
+                    className={`px-2 py-0.5 rounded text-[11px] font-medium ${
+                      priceFeed?.liveConfigured
+                        ? 'bg-[#CCFBF1] text-[#0F766E]'
+                        : 'bg-[#E2E8F0] text-[#475569]'
+                    }`}
+                  >
+                    {priceFeed?.activeStatus === 'live' ? 'Live Feed Connected' : 'Curated Snapshot'}
+                  </span>
+                </div>
+                <p className="text-xs text-[#475569]">
+                  {priceFeed?.message || 'Using curated local price snapshots. Configure PRICE_API_BASE_URL and PRICE_API_KEY on the server to enable optional live retail sync.'}
+                </p>
+                {priceFeed?.providerHost && (
+                  <p className="text-[11px] text-[#64748B]">
+                    Provider host: <span className="font-mono text-[#0F172A]">{priceFeed.providerHost}</span>
+                  </p>
+                )}
+                <button
+                  type="button"
+                  onClick={() => void handleSyncPrices()}
+                  disabled={!priceFeed?.liveConfigured || !canMutate || syncingPrices}
+                  className="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-[#0F172A] bg-white border border-[#E2E8F0] hover:border-[#0F766E] disabled:opacity-50 disabled:cursor-not-allowed rounded-lg mt-1 cursor-pointer"
+                >
+                  <RefreshCw className={`w-3.5 h-3.5 text-[#0F766E] ${syncingPrices ? 'animate-spin' : ''}`} />
+                  <span>{syncingPrices ? 'Syncing Prices...' : 'Sync Live Prices'}</span>
+                </button>
               </div>
             </div>
           )}

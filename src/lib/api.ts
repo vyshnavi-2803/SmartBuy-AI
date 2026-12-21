@@ -12,6 +12,7 @@ import type {
   ReviewAnalysis,
   ReviewItem,
 } from '../types.ts';
+import { auth } from './firebase.ts';
 
 async function fetchJson<T>(url: string, init?: RequestInit): Promise<T> {
   const res = await fetch(url, init);
@@ -20,6 +21,41 @@ async function fetchJson<T>(url: string, init?: RequestInit): Promise<T> {
     throw new Error((data as { error?: string }).error || `Request failed (${res.status})`);
   }
   return data as T;
+}
+
+async function fetchAuthJson<T>(url: string, init: RequestInit = {}): Promise<T> {
+  const headers = new Headers(init.headers);
+  const currentUser = auth.currentUser;
+  if (currentUser) {
+    const token = await currentUser.getIdToken();
+    headers.set('Authorization', `Bearer ${token}`);
+  }
+  return fetchJson<T>(url, { ...init, headers });
+}
+
+export interface AuthRoleStatus {
+  authenticated: boolean;
+  email: string | null;
+  isAdmin: boolean;
+}
+
+export function fetchAuthStatus(): Promise<AuthRoleStatus> {
+  return fetchAuthJson<AuthRoleStatus>('/api/auth/me');
+}
+
+export interface PriceFeedStatus {
+  liveConfigured: boolean;
+  providerHost: string | null;
+  activeStatus: 'live' | 'curated';
+  message: string;
+}
+
+export function fetchPriceFeedStatus(): Promise<PriceFeedStatus> {
+  return fetchJson<PriceFeedStatus>('/api/prices/status');
+}
+
+export function refreshLivePricesApi(): Promise<{ syncedCount: number; status: PriceFeedStatus }> {
+  return fetchAuthJson('/api/prices/refresh', { method: 'POST' });
 }
 
 export interface AiHealthStatus {
@@ -32,6 +68,7 @@ export interface AiHealthStatus {
   smartphones: number;
   totalReviews: number;
   dataStore: 'json';
+  priceFeed?: PriceFeedStatus;
 }
 
 export function fetchAiHealth(): Promise<AiHealthStatus> {
@@ -97,7 +134,7 @@ export function createProductApi(payload: UpsertProductPayload): Promise<{
   product: Product;
   reviewAnalysis: ReviewAnalysis;
 }> {
-  return fetchJson('/api/products', {
+  return fetchAuthJson('/api/products', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
@@ -111,7 +148,7 @@ export function updateProductApi(
   product: Product;
   reviewAnalysis: ReviewAnalysis;
 }> {
-  return fetchJson(`/api/products/${encodeURIComponent(id)}`, {
+  return fetchAuthJson(`/api/products/${encodeURIComponent(id)}`, {
     method: 'PUT',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
@@ -119,7 +156,7 @@ export function updateProductApi(
 }
 
 export function deleteProductApi(id: string): Promise<{ deletedId: string; totalProducts: number }> {
-  return fetchJson(`/api/products/${encodeURIComponent(id)}`, {
+  return fetchAuthJson(`/api/products/${encodeURIComponent(id)}`, {
     method: 'DELETE',
   });
 }
@@ -139,7 +176,7 @@ export function addReviewApi(
   product: Product;
   analysis: ReviewAnalysis;
 }> {
-  return fetchJson(`/api/products/${encodeURIComponent(productId)}/reviews`, {
+  return fetchAuthJson(`/api/products/${encodeURIComponent(productId)}/reviews`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
@@ -154,7 +191,7 @@ export function importCatalogApi(payload: {
   products: Product[];
   reviewsByProduct: Record<string, ReviewItem[]>;
 }): Promise<{ importedProducts: number; totalReviews: number }> {
-  return fetchJson('/api/catalog/import', {
+  return fetchAuthJson('/api/catalog/import', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),

@@ -21,6 +21,8 @@ import {
   generateAdvisorResponse,
   getProductEmbeddings,
 } from '../services/gemini.ts';
+import { getPriceFeedStatus, syncLivePrices } from '../services/priceFeed.ts';
+import { optionalAuth, requireAdmin, type AuthedRequest } from '../middleware/auth.ts';
 import type { ExtractedContext, MatchBreakdown, Product, ReviewAnalysis, ReviewItem } from '../../src/types.ts';
 
 export const apiRouter = Router();
@@ -123,6 +125,38 @@ function quickKeywordContext(query: string): ExtractedContext {
   };
 }
 
+// GET /api/auth/me — Verify caller's Firebase ID token and admin status
+apiRouter.get('/auth/me', optionalAuth, (req: AuthedRequest, res: Response) => {
+  if (!req.authUser) {
+    res.json({ authenticated: false, email: null, isAdmin: false });
+    return;
+  }
+  res.json({
+    authenticated: true,
+    email: req.authUser.email,
+    isAdmin: req.authUser.isAdmin,
+  });
+});
+
+// GET /api/prices/status — Honest external retail price API configuration status
+apiRouter.get('/prices/status', (_req: Request, res: Response) => {
+  res.json(getPriceFeedStatus());
+});
+
+// POST /api/prices/refresh — Sync verified external prices if PRICE_API_* configured (admin only)
+apiRouter.post('/prices/refresh', requireAdmin, async (_req: Request, res: Response) => {
+  try {
+    const result = await syncLivePrices(catalogProducts);
+    if (result.syncedCount > 0) {
+      recalculateCatalogScores();
+      persistCatalog();
+    }
+    res.json(result);
+  } catch (err) {
+    res.status(502).json({ error: err instanceof Error ? err.message : 'Unable to sync external prices.' });
+  }
+});
+
 // GET /api/health/ai — Transparent AI engine & catalog store health (never exposes keys)
 apiRouter.get('/health/ai', (_req: Request, res: Response) => {
   const configured = Boolean(process.env.GEMINI_API_KEY);
@@ -138,6 +172,7 @@ apiRouter.get('/health/ai', (_req: Request, res: Response) => {
     smartphones: catalogProducts.filter((p) => p.category === 'smartphone').length,
     totalReviews,
     dataStore: 'json',
+    priceFeed: getPriceFeedStatus(),
   });
 });
 
@@ -289,7 +324,7 @@ const createProductSchema = z.object({
 
 const updateProductSchema = createProductSchema.partial();
 
-apiRouter.post('/products', (req: Request, res: Response) => {
+apiRouter.post('/products', requireAdmin, (req: Request, res: Response) => {
   const parsed = createProductSchema.safeParse(req.body);
   if (!parsed.success) {
     res.status(400).json({ error: parsed.error.issues[0]?.message ?? 'Invalid product payload.' });
@@ -340,7 +375,7 @@ apiRouter.post('/products', (req: Request, res: Response) => {
   res.status(201).json({ product, reviewAnalysis: reviewAnalyses[id] });
 });
 
-apiRouter.put('/products/:id', (req: Request, res: Response) => {
+apiRouter.put('/products/:id', requireAdmin, (req: Request, res: Response) => {
   const idx = catalogProducts.findIndex((p) => p.id === req.params.id);
   if (idx === -1) {
     res.status(404).json({ error: 'Product not found.' });
@@ -386,7 +421,7 @@ apiRouter.put('/products/:id', (req: Request, res: Response) => {
   res.json({ product: updated, reviewAnalysis: reviewAnalyses[updated.id] });
 });
 
-apiRouter.delete('/products/:id', (req: Request, res: Response) => {
+apiRouter.delete('/products/:id', requireAdmin, (req: Request, res: Response) => {
   const idx = catalogProducts.findIndex((p) => p.id === req.params.id);
   if (idx === -1) {
     res.status(404).json({ error: 'Product not found.' });
@@ -411,7 +446,7 @@ const addReviewSchema = z.object({
   reviewDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
 });
 
-apiRouter.post('/products/:id/reviews', (req: Request, res: Response) => {
+apiRouter.post('/products/:id/reviews', requireAdmin, (req: Request, res: Response) => {
   const product = catalogProducts.find((p) => p.id === req.params.id);
   if (!product) {
     res.status(404).json({ error: 'Product not found.' });
@@ -487,7 +522,7 @@ const importCatalogSchema = z.object({
   reviewsByProduct: z.record(z.string(), z.array(z.any())).default({}),
 });
 
-apiRouter.post('/catalog/import', (req: Request, res: Response) => {
+apiRouter.post('/catalog/import', requireAdmin, (req: Request, res: Response) => {
   const parsed = importCatalogSchema.safeParse(req.body);
   if (!parsed.success) {
     res.status(400).json({ error: parsed.error.issues[0]?.message ?? 'Invalid catalog JSON structure.' });
