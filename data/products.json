@@ -1,0 +1,2989 @@
+[
+  {
+    "id": "acer-aspire-lite-15",
+    "name": "Acer Aspire Lite 15",
+    "brand": "Acer",
+    "category": "laptop",
+    "priceInr": 36990,
+    "originalPriceInr": 44990,
+    "avgRating": 4.1,
+    "reviewCount": 1240,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "student",
+    "tagline": "Dependable everyday laptop for college assignments, browsing, and light coding.",
+    "specs": {
+      "processor": "Intel Core i5-12450H",
+      "processorTier": 5.5,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageType": "NVMe SSD",
+      "displaySizeIn": 15.6,
+      "displaySpec": "FHD IPS Anti-Glare 300 nits",
+      "refreshRateHz": 60,
+      "batterySpec": "54 Wh (3-cell)",
+      "batteryHoursEst": 6.5,
+      "weightKg": 1.59,
+      "cameraOrGpu": "Intel UHD Graphics",
+      "os": "Windows 11 Home",
+      "buildMaterial": "Metallic lid, polycarbonate deck",
+      "connectivity": "Wi-Fi 6, Bluetooth 5.1, USB-C, HDMI",
+      "useCaseTags": [
+        "student",
+        "coding",
+        "office",
+        "budget",
+        "everyday"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 44699,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 44199,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 43599,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 42499,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 44299,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 36990,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 69,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 69,
+      "specScore": 49,
+      "priceFairness": 82,
+      "ratingScore": 82,
+      "trustScore": 68,
+      "warrantyScore": 73
+    },
+    "integrityScore": 68,
+    "flaggedReviewsCount": 3
+  },
+  {
+    "id": "lenovo-ideapad-slim-3-r5",
+    "name": "Lenovo IdeaPad Slim 3 Ryzen 5",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "priceInr": 41490,
+    "originalPriceInr": 52990,
+    "avgRating": 4.3,
+    "reviewCount": 2180,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "student",
+    "tagline": "Comfortable keyboard and strong multi-core value for B.Tech coursework.",
+    "specs": {
+      "processor": "AMD Ryzen 5 7520U",
+      "processorTier": 5.8,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageType": "NVMe SSD",
+      "displaySizeIn": 15.6,
+      "displaySpec": "FHD IPS Low Blue Light",
+      "refreshRateHz": 60,
+      "batterySpec": "47 Wh Rapid Charge",
+      "batteryHoursEst": 7.5,
+      "weightKg": 1.62,
+      "cameraOrGpu": "AMD Radeon 610M",
+      "os": "Windows 11 Home",
+      "buildMaterial": "MIL-STD tested matte chassis",
+      "connectivity": "Wi-Fi 6, USB-C PD, HDMI 1.4",
+      "useCaseTags": [
+        "student",
+        "coding",
+        "office",
+        "battery",
+        "budget"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 52990,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 52399,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 51699,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 50199,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 51999,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 41490,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 73,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 73,
+      "specScore": 51,
+      "priceFairness": 83,
+      "ratingScore": 86,
+      "trustScore": 84,
+      "warrantyScore": 73
+    },
+    "integrityScore": 84,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "hp-pavilion-15-eg",
+    "name": "HP Pavilion 15 (13th Gen i5)",
+    "brand": "HP",
+    "category": "laptop",
+    "priceInr": 56990,
+    "originalPriceInr": 68990,
+    "avgRating": 4.2,
+    "reviewCount": 1840,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "ultrabook",
+    "tagline": "Balanced ultrabook styling with crisp IPS panel and reliable India service.",
+    "specs": {
+      "processor": "Intel Core i5-1335U",
+      "processorTier": 6.4,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageType": "PCIe Gen4 SSD",
+      "displaySizeIn": 15.6,
+      "displaySpec": "FHD IPS Micro-Edge 250 nits",
+      "refreshRateHz": 60,
+      "batterySpec": "41 Wh Fast Charge",
+      "batteryHoursEst": 7,
+      "weightKg": 1.75,
+      "cameraOrGpu": "Intel Iris Xe Graphics",
+      "os": "Windows 11 Home",
+      "buildMaterial": "Brushed aluminum deck",
+      "connectivity": "Wi-Fi 6, Bluetooth 5.3, USB-C 10Gbps",
+      "useCaseTags": [
+        "office",
+        "student",
+        "coding",
+        "everyday",
+        "multitasking"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 68990,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 67999,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 67299,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 65899,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 67999,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 56990,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 72,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 72,
+      "specScore": 53,
+      "priceFairness": 79,
+      "ratingScore": 84,
+      "trustScore": 84,
+      "warrantyScore": 73
+    },
+    "integrityScore": 84,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "asus-vivobook-s15-oled",
+    "name": "ASUS Vivobook S15 OLED",
+    "brand": "ASUS",
+    "category": "laptop",
+    "priceInr": 67990,
+    "originalPriceInr": 79990,
+    "avgRating": 4.5,
+    "reviewCount": 960,
+    "warrantyMonths": 12,
+    "releaseYear": 2026,
+    "imageKey": "ultrabook",
+    "tagline": "Vivid 2.8K 120Hz OLED display built for creators, media, and heavy coding.",
+    "specs": {
+      "processor": "Intel Core Ultra 5 125H",
+      "processorTier": 7.8,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageType": "PCIe Gen4 SSD",
+      "displaySizeIn": 15.6,
+      "displaySpec": "2.8K Lumina OLED 600 nits",
+      "refreshRateHz": 120,
+      "batterySpec": "75 Wh Long-Life",
+      "batteryHoursEst": 10,
+      "weightKg": 1.5,
+      "cameraOrGpu": "Intel Arc Graphics",
+      "os": "Windows 11 Home",
+      "buildMaterial": "CNC aluminum unibody",
+      "connectivity": "Wi-Fi 6E, Thunderbolt 4 x2, HDMI 2.1",
+      "useCaseTags": [
+        "creator",
+        "coding",
+        "student",
+        "battery",
+        "display",
+        "light-gaming"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 79799,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 79599,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 77999,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 76799,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 78999,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 67990,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 82,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 82,
+      "specScore": 73,
+      "priceFairness": 98,
+      "ratingScore": 90,
+      "trustScore": 60,
+      "warrantyScore": 73
+    },
+    "integrityScore": 60,
+    "flaggedReviewsCount": 4
+  },
+  {
+    "id": "lenovo-loq-rtx4050",
+    "name": "Lenovo LOQ 15 (RTX 4050)",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "priceInr": 74990,
+    "originalPriceInr": 89990,
+    "avgRating": 4.4,
+    "reviewCount": 1620,
+    "warrantyMonths": 12,
+    "releaseYear": 2026,
+    "imageKey": "gaming",
+    "tagline": "Top-value 1080p gaming and ML/CUDA laptop under ₹75,000.",
+    "specs": {
+      "processor": "AMD Ryzen 7 7435HS",
+      "processorTier": 8.6,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageType": "PCIe Gen4 SSD",
+      "displaySizeIn": 15.6,
+      "displaySpec": "FHD IPS 100% sRGB 300 nits",
+      "refreshRateHz": 144,
+      "batterySpec": "60 Wh",
+      "batteryHoursEst": 4.5,
+      "weightKg": 2.38,
+      "cameraOrGpu": "NVIDIA RTX 4050 6GB",
+      "os": "Windows 11 Home",
+      "buildMaterial": "Reinforced thermal polycarbonate",
+      "connectivity": "Wi-Fi 6, USB-C PD 140W, Ethernet, HDMI 2.1",
+      "useCaseTags": [
+        "gaming",
+        "coding",
+        "ml-ai",
+        "creator",
+        "performance"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 89990,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 88899,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 88399,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 85799,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 88699,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 74990,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 81,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 81,
+      "specScore": 65,
+      "priceFairness": 86,
+      "ratingScore": 88,
+      "trustScore": 97,
+      "warrantyScore": 73
+    },
+    "integrityScore": 97,
+    "flaggedReviewsCount": 0
+  },
+  {
+    "id": "acer-nitro-v15-rtx4050",
+    "name": "Acer Nitro V 15 (RTX 4050)",
+    "brand": "Acer",
+    "category": "laptop",
+    "priceInr": 71990,
+    "originalPriceInr": 84990,
+    "avgRating": 4.2,
+    "reviewCount": 1410,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "gaming",
+    "tagline": "Aggressive gaming performance per rupee with dual-fan cooling.",
+    "specs": {
+      "processor": "Intel Core i5-13420H",
+      "processorTier": 8.1,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageType": "PCIe Gen4 SSD",
+      "displaySizeIn": 15.6,
+      "displaySpec": "FHD IPS 250 nits",
+      "refreshRateHz": 144,
+      "batterySpec": "57 Wh",
+      "batteryHoursEst": 4.2,
+      "weightKg": 2.1,
+      "cameraOrGpu": "NVIDIA RTX 4050 6GB",
+      "os": "Windows 11 Home",
+      "buildMaterial": "Matte graphite polymer",
+      "connectivity": "Wi-Fi 6, Thunderbolt 4, Ethernet, HDMI 2.1",
+      "useCaseTags": [
+        "gaming",
+        "performance",
+        "budget",
+        "coding"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 84699,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 84699,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 83299,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 81199,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 83899,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 71990,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 77,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 77,
+      "specScore": 63,
+      "priceFairness": 85,
+      "ratingScore": 84,
+      "trustScore": 84,
+      "warrantyScore": 73
+    },
+    "integrityScore": 84,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "apple-macbook-air-m2",
+    "name": "Apple MacBook Air M2 (16GB)",
+    "brand": "Apple",
+    "category": "laptop",
+    "priceInr": 84900,
+    "originalPriceInr": 99900,
+    "avgRating": 4.8,
+    "reviewCount": 4120,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "ultrabook",
+    "tagline": "Fanless silence, all-day battery life, and rock-solid build for developers.",
+    "specs": {
+      "processor": "Apple M2 (8-core CPU)",
+      "processorTier": 8.5,
+      "ramGb": 16,
+      "storageGb": 256,
+      "storageType": "Apple NVMe SSD",
+      "displaySizeIn": 13.6,
+      "displaySpec": "Liquid Retina 500 nits P3",
+      "refreshRateHz": 60,
+      "batterySpec": "52.6 Wh Li-Po",
+      "batteryHoursEst": 15,
+      "weightKg": 1.24,
+      "cameraOrGpu": "Apple 8-core GPU",
+      "os": "macOS",
+      "buildMaterial": "Recycled aluminum unibody",
+      "connectivity": "Wi-Fi 6, MagSafe 3, Thunderbolt/USB4 x2",
+      "useCaseTags": [
+        "coding",
+        "student",
+        "battery",
+        "portability",
+        "creator",
+        "office"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 99900,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 98999,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 97599,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 95299,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 98599,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 84900,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 76,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 76,
+      "specScore": 66,
+      "priceFairness": 83,
+      "ratingScore": 96,
+      "trustScore": 60,
+      "warrantyScore": 73
+    },
+    "integrityScore": 60,
+    "flaggedReviewsCount": 4
+  },
+  {
+    "id": "apple-macbook-air-m3-13",
+    "name": "Apple MacBook Air M3 (13-inch)",
+    "brand": "Apple",
+    "category": "laptop",
+    "priceInr": 109900,
+    "originalPriceInr": 119900,
+    "avgRating": 4.8,
+    "reviewCount": 2350,
+    "warrantyMonths": 12,
+    "releaseYear": 2026,
+    "imageKey": "student",
+    "tagline": "Refined ultraportable benchmark with hardware ray tracing and 16-hour endurance.",
+    "specs": {
+      "processor": "Apple M3 (8-core CPU)",
+      "processorTier": 9.2,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageType": "Apple NVMe SSD",
+      "displaySizeIn": 13.6,
+      "displaySpec": "Liquid Retina 500 nits P3",
+      "refreshRateHz": 60,
+      "batterySpec": "52.6 Wh Li-Po",
+      "batteryHoursEst": 16,
+      "weightKg": 1.24,
+      "cameraOrGpu": "Apple 10-core GPU",
+      "os": "macOS",
+      "buildMaterial": "Anodized aluminum unibody",
+      "connectivity": "Wi-Fi 6E, MagSafe 3, Thunderbolt/USB4 x2",
+      "useCaseTags": [
+        "coding",
+        "creator",
+        "battery",
+        "portability",
+        "office",
+        "premium"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 119499,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 118899,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 118099,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 116699,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 118999,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 109900,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 82,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 82,
+      "specScore": 73,
+      "priceFairness": 82,
+      "ratingScore": 96,
+      "trustScore": 84,
+      "warrantyScore": 73
+    },
+    "integrityScore": 84,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "dell-inspiron-14-plus",
+    "name": "Dell Inspiron 14 Plus (Ultra 7)",
+    "brand": "Dell",
+    "category": "laptop",
+    "priceInr": 89990,
+    "originalPriceInr": 104990,
+    "avgRating": 4.3,
+    "reviewCount": 780,
+    "warrantyMonths": 12,
+    "releaseYear": 2026,
+    "imageKey": "ultrabook",
+    "tagline": "Crisp 2.2K workspace and solid on-site Dell India support for engineers.",
+    "specs": {
+      "processor": "Intel Core Ultra 7 155H",
+      "processorTier": 8.7,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageType": "PCIe Gen4 SSD",
+      "displaySizeIn": 14,
+      "displaySpec": "2.2K WVA ComfortView 300 nits",
+      "refreshRateHz": 60,
+      "batterySpec": "64 Wh ExpressCharge",
+      "batteryHoursEst": 10.5,
+      "weightKg": 1.6,
+      "cameraOrGpu": "Intel Arc Graphics",
+      "os": "Windows 11 Home",
+      "buildMaterial": "Aluminum chassis",
+      "connectivity": "Wi-Fi 6E, Thunderbolt 4, HDMI 1.4, microSD",
+      "useCaseTags": [
+        "coding",
+        "office",
+        "portability",
+        "battery",
+        "multitasking"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 104990,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 104299,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 103299,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 101299,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 103699,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 89990,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 83,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 83,
+      "specScore": 73,
+      "priceFairness": 89,
+      "ratingScore": 86,
+      "trustScore": 97,
+      "warrantyScore": 73
+    },
+    "integrityScore": 97,
+    "flaggedReviewsCount": 0
+  },
+  {
+    "id": "hp-omen-16-rtx4060",
+    "name": "HP Omen 16 (RTX 4060)",
+    "brand": "HP",
+    "category": "laptop",
+    "priceInr": 104990,
+    "originalPriceInr": 124990,
+    "avgRating": 4.5,
+    "reviewCount": 890,
+    "warrantyMonths": 12,
+    "releaseYear": 2026,
+    "imageKey": "gaming",
+    "tagline": "Desktop-class 1440p gaming and local AI prototyping with understated looks.",
+    "specs": {
+      "processor": "AMD Ryzen 7 7840HS",
+      "processorTier": 9.1,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageType": "PCIe Gen4 SSD",
+      "displaySizeIn": 16.1,
+      "displaySpec": "FHD IPS 100% sRGB 300 nits",
+      "refreshRateHz": 165,
+      "batterySpec": "83 Wh Fast Charge",
+      "batteryHoursEst": 6,
+      "weightKg": 2.35,
+      "cameraOrGpu": "NVIDIA RTX 4060 8GB",
+      "os": "Windows 11 Home",
+      "buildMaterial": "Anodized dark aluminum deck",
+      "connectivity": "Wi-Fi 6E, USB-C PD, Ethernet, HDMI 2.1",
+      "useCaseTags": [
+        "gaming",
+        "ml-ai",
+        "creator",
+        "performance"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 124990,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 123299,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 122199,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 119899,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 123299,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 104990,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 80,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 80,
+      "specScore": 77,
+      "priceFairness": 88,
+      "ratingScore": 90,
+      "trustScore": 60,
+      "warrantyScore": 73
+    },
+    "integrityScore": 60,
+    "flaggedReviewsCount": 4
+  },
+  {
+    "id": "lenovo-thinkpad-e14-g6",
+    "name": "Lenovo ThinkPad E14 Gen 6",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "priceInr": 62990,
+    "originalPriceInr": 74990,
+    "avgRating": 4.6,
+    "reviewCount": 640,
+    "warrantyMonths": 36,
+    "releaseYear": 2026,
+    "imageKey": "student",
+    "tagline": "Best-in-class typing feel, 3-year business warranty, and upgradeable RAM.",
+    "specs": {
+      "processor": "AMD Ryzen 5 7535HS",
+      "processorTier": 7.4,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageType": "PCIe Gen4 SSD",
+      "displaySizeIn": 14,
+      "displaySpec": "WUXGA IPS 16:10 300 nits",
+      "refreshRateHz": 60,
+      "batterySpec": "57 Wh",
+      "batteryHoursEst": 9.5,
+      "weightKg": 1.44,
+      "cameraOrGpu": "AMD Radeon 660M",
+      "os": "Windows 11 Pro",
+      "buildMaterial": "Aluminum top & bottom cover",
+      "connectivity": "Wi-Fi 6, USB4, Ethernet, HDMI 2.1",
+      "useCaseTags": [
+        "coding",
+        "office",
+        "portability",
+        "battery",
+        "durability"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 74799,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 74599,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 72999,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 71799,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 73999,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 62990,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 79,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 79,
+      "specScore": 59,
+      "priceFairness": 84,
+      "ratingScore": 92,
+      "trustScore": 84,
+      "warrantyScore": 100
+    },
+    "integrityScore": 84,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "asus-rog-zephyrus-g14",
+    "name": "ASUS ROG Zephyrus G14 OLED",
+    "brand": "ASUS",
+    "category": "laptop",
+    "priceInr": 149990,
+    "originalPriceInr": 169990,
+    "avgRating": 4.7,
+    "reviewCount": 520,
+    "warrantyMonths": 12,
+    "releaseYear": 2026,
+    "imageKey": "gaming",
+    "tagline": "Ultraportable aluminum creator and gaming flagship with 3K 120Hz OLED.",
+    "specs": {
+      "processor": "AMD Ryzen 9 8945HS",
+      "processorTier": 9.8,
+      "ramGb": 32,
+      "storageGb": 1024,
+      "storageType": "PCIe Gen4 SSD",
+      "displaySizeIn": 14,
+      "displaySpec": "3K Nebula OLED 500 nits",
+      "refreshRateHz": 120,
+      "batterySpec": "73 Wh",
+      "batteryHoursEst": 9,
+      "weightKg": 1.5,
+      "cameraOrGpu": "NVIDIA RTX 4060 8GB",
+      "os": "Windows 11 Home",
+      "buildMaterial": "CNC milled aluminum",
+      "connectivity": "Wi-Fi 6E, USB4, HDMI 2.1, microSD UHS-II",
+      "useCaseTags": [
+        "gaming",
+        "creator",
+        "ml-ai",
+        "portability",
+        "performance",
+        "premium"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 169990,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 168599,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 167899,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 164399,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 168299,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 149990,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 87,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 87,
+      "specScore": 89,
+      "priceFairness": 84,
+      "ratingScore": 94,
+      "trustScore": 84,
+      "warrantyScore": 73
+    },
+    "integrityScore": 84,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "cmf-phone-1",
+    "name": "CMF Phone 1 (8GB / 128GB)",
+    "brand": "Nothing",
+    "category": "smartphone",
+    "priceInr": 14999,
+    "originalPriceInr": 17999,
+    "avgRating": 4.2,
+    "reviewCount": 3840,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "vector",
+    "tagline": "Clean bloat-free software and bright 120Hz AMOLED under ₹15,000.",
+    "specs": {
+      "processor": "MediaTek Dimensity 7300",
+      "processorTier": 5.5,
+      "ramGb": 8,
+      "storageGb": 128,
+      "storageType": "UFS 2.2",
+      "displaySizeIn": 6.67,
+      "displaySpec": "Super AMOLED 2000 nits peak",
+      "refreshRateHz": 120,
+      "batterySpec": "5000 mAh, 33W wired",
+      "batteryHoursEst": 15,
+      "weightKg": 0.197,
+      "cameraOrGpu": "50MP Sony IMX882 Main",
+      "os": "Nothing OS (Android)",
+      "buildMaterial": "Modular removable matte back",
+      "connectivity": "5G, Wi-Fi 6, Bluetooth 5.3, microSD",
+      "useCaseTags": [
+        "budget",
+        "everyday",
+        "student",
+        "battery",
+        "display"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 17899,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 17899,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 17599,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 17099,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 17699,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 14999,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 75,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 75,
+      "specScore": 57,
+      "priceFairness": 91,
+      "ratingScore": 84,
+      "trustScore": 68,
+      "warrantyScore": 73
+    },
+    "integrityScore": 68,
+    "flaggedReviewsCount": 3
+  },
+  {
+    "id": "moto-edge-50-fusion",
+    "name": "Motorola Edge 50 Fusion",
+    "brand": "Motorola",
+    "category": "smartphone",
+    "priceInr": 22999,
+    "originalPriceInr": 25999,
+    "avgRating": 4.4,
+    "reviewCount": 4120,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "camera_phone",
+    "tagline": "IP68 curved pOLED display, clean Android experience, and fast 68W charging.",
+    "specs": {
+      "processor": "Snapdragon 7s Gen 2",
+      "processorTier": 6.4,
+      "ramGb": 12,
+      "storageGb": 256,
+      "storageType": "UFS 2.2",
+      "displaySizeIn": 6.7,
+      "displaySpec": "pOLED 10-bit 1600 nits",
+      "refreshRateHz": 144,
+      "batterySpec": "5000 mAh, 68W TurboPower",
+      "batteryHoursEst": 15.5,
+      "weightKg": 0.175,
+      "cameraOrGpu": "50MP LYT-700C OIS + 13MP UW",
+      "os": "Hello UI (Clean Android)",
+      "buildMaterial": "Vegan leather / IP68",
+      "connectivity": "5G, NFC, Wi-Fi 6, Dolby Atmos",
+      "useCaseTags": [
+        "everyday",
+        "camera",
+        "battery",
+        "display",
+        "student",
+        "portability"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 25999,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 25799,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 25499,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 25099,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 25699,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 22999,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 85,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 85,
+      "specScore": 71,
+      "priceFairness": 100,
+      "ratingScore": 88,
+      "trustScore": 84,
+      "warrantyScore": 73
+    },
+    "integrityScore": 84,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "poco-x7-pro",
+    "name": "POCO X7 Pro (12GB / 256GB)",
+    "brand": "POCO",
+    "category": "smartphone",
+    "priceInr": 26999,
+    "originalPriceInr": 31999,
+    "avgRating": 4.3,
+    "reviewCount": 2890,
+    "warrantyMonths": 12,
+    "releaseYear": 2026,
+    "imageKey": "vector",
+    "tagline": "Flagship-adjacent gaming speed and huge 6550mAh battery under ₹27,000.",
+    "specs": {
+      "processor": "MediaTek Dimensity 8400 Ultra",
+      "processorTier": 8.3,
+      "ramGb": 12,
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "displaySizeIn": 6.67,
+      "displaySpec": "1.5K AMOLED 3200 nits peak",
+      "refreshRateHz": 120,
+      "batterySpec": "6550 mAh, 90W HyperCharge",
+      "batteryHoursEst": 19,
+      "weightKg": 0.195,
+      "cameraOrGpu": "50MP OIS Main + 8MP UW",
+      "os": "HyperOS (Android)",
+      "buildMaterial": "Gorilla Glass 7i / IP68",
+      "connectivity": "5G, Wi-Fi 6, IR Blaster, NFC",
+      "useCaseTags": [
+        "gaming",
+        "battery",
+        "performance",
+        "budget",
+        "display"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 31799,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 31499,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 31099,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 30399,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 31599,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 26999,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 87,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 87,
+      "specScore": 79,
+      "priceFairness": 100,
+      "ratingScore": 86,
+      "trustScore": 84,
+      "warrantyScore": 73
+    },
+    "integrityScore": 84,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "nothing-phone-2a-plus",
+    "name": "Nothing Phone (2a) Plus",
+    "brand": "Nothing",
+    "category": "smartphone",
+    "priceInr": 24999,
+    "originalPriceInr": 29999,
+    "avgRating": 4.4,
+    "reviewCount": 2310,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "flagship_phone",
+    "tagline": "Distinctive transparent aesthetic with crisp software polish and dual 50MP cameras.",
+    "specs": {
+      "processor": "Dimensity 7350 Pro",
+      "processorTier": 6.6,
+      "ramGb": 8,
+      "storageGb": 256,
+      "storageType": "UFS 2.2",
+      "displaySizeIn": 6.7,
+      "displaySpec": "Flexible AMOLED 1300 nits",
+      "refreshRateHz": 120,
+      "batterySpec": "5000 mAh, 50W wired",
+      "batteryHoursEst": 16,
+      "weightKg": 0.19,
+      "cameraOrGpu": "Dual 50MP Rear + 50MP Selfie",
+      "os": "Nothing OS (Android)",
+      "buildMaterial": "Transparent polycarbonate + Glyph",
+      "connectivity": "5G, NFC, Wi-Fi 6, Bluetooth 5.3",
+      "useCaseTags": [
+        "everyday",
+        "camera",
+        "student",
+        "design",
+        "battery"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 29999,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 29799,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 29399,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 28799,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 29599,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 24999,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 78,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 78,
+      "specScore": 65,
+      "priceFairness": 95,
+      "ratingScore": 88,
+      "trustScore": 60,
+      "warrantyScore": 73
+    },
+    "integrityScore": 60,
+    "flaggedReviewsCount": 4
+  },
+  {
+    "id": "oneplus-nord-4",
+    "name": "OnePlus Nord 4 (12GB / 256GB)",
+    "brand": "OnePlus",
+    "category": "smartphone",
+    "priceInr": 29999,
+    "originalPriceInr": 32999,
+    "avgRating": 4.5,
+    "reviewCount": 3420,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "flagship_phone",
+    "tagline": "Rare all-metal unibody with 100W charging and 6 years of security updates.",
+    "specs": {
+      "processor": "Snapdragon 7+ Gen 3",
+      "processorTier": 8.1,
+      "ramGb": 12,
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "displaySizeIn": 6.74,
+      "displaySpec": "1.5K AMOLED Aqua Touch",
+      "refreshRateHz": 120,
+      "batterySpec": "5500 mAh, 100W SUPERVOOC",
+      "batteryHoursEst": 17.5,
+      "weightKg": 0.199,
+      "cameraOrGpu": "50MP Sony LYT-600 OIS",
+      "os": "OxygenOS (Android)",
+      "buildMaterial": "CNC metal unibody",
+      "connectivity": "5G, Wi-Fi 6, NFC, Alert Slider",
+      "useCaseTags": [
+        "performance",
+        "battery",
+        "everyday",
+        "durability",
+        "gaming"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 32999,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 32699,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 32599,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 32199,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 32699,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 29999,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 89,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 89,
+      "specScore": 77,
+      "priceFairness": 100,
+      "ratingScore": 90,
+      "trustScore": 97,
+      "warrantyScore": 73
+    },
+    "integrityScore": 97,
+    "flaggedReviewsCount": 0
+  },
+  {
+    "id": "samsung-galaxy-a55",
+    "name": "Samsung Galaxy A55 5G",
+    "brand": "Samsung",
+    "category": "smartphone",
+    "priceInr": 34999,
+    "originalPriceInr": 42999,
+    "avgRating": 4.3,
+    "reviewCount": 2760,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "camera_phone",
+    "tagline": "Premium glass-and-aluminum midranger with Knox security and dependable cameras.",
+    "specs": {
+      "processor": "Exynos 1480",
+      "processorTier": 6.8,
+      "ramGb": 8,
+      "storageGb": 256,
+      "storageType": "UFS 3.1",
+      "displaySizeIn": 6.6,
+      "displaySpec": "FHD+ Super AMOLED Vision Booster",
+      "refreshRateHz": 120,
+      "batterySpec": "5000 mAh, 25W wired",
+      "batteryHoursEst": 15.5,
+      "weightKg": 0.213,
+      "cameraOrGpu": "50MP OIS + 12MP UW + 5MP Macro",
+      "os": "One UI (Android)",
+      "buildMaterial": "Gorilla Glass Victus+ & aluminum",
+      "connectivity": "5G, IP67, eSIM, NFC, microSD",
+      "useCaseTags": [
+        "camera",
+        "everyday",
+        "durability",
+        "office"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 42899,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 42699,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 41699,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 40899,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 42299,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 34999,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 80,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 80,
+      "specScore": 66,
+      "priceFairness": 90,
+      "ratingScore": 86,
+      "trustScore": 84,
+      "warrantyScore": 73
+    },
+    "integrityScore": 84,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "iqoo-neo-10r",
+    "name": "iQOO Neo 10R (12GB / 256GB)",
+    "brand": "iQOO",
+    "category": "smartphone",
+    "priceInr": 28999,
+    "originalPriceInr": 33999,
+    "avgRating": 4.5,
+    "reviewCount": 1940,
+    "warrantyMonths": 12,
+    "releaseYear": 2026,
+    "imageKey": "vector",
+    "tagline": "Stable 90fps mobile gaming thermals paired with a slim 6400mAh chassis.",
+    "specs": {
+      "processor": "Snapdragon 8s Gen 3",
+      "processorTier": 8.6,
+      "ramGb": 12,
+      "storageGb": 256,
+      "storageType": "UFS 4.1",
+      "displaySizeIn": 6.78,
+      "displaySpec": "1.5K AMOLED 144Hz",
+      "refreshRateHz": 144,
+      "batterySpec": "6400 mAh, 80W FlashCharge",
+      "batteryHoursEst": 18.5,
+      "weightKg": 0.196,
+      "cameraOrGpu": "50MP IMX882 OIS + 8MP UW",
+      "os": "Funtouch OS (Android)",
+      "buildMaterial": "Matte composite frame, IP65",
+      "connectivity": "5G, Wi-Fi 6, IR Blaster, Vapor Chamber",
+      "useCaseTags": [
+        "gaming",
+        "performance",
+        "battery",
+        "display"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 33999,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 33599,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 33499,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 32599,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 33599,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 28999,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 85,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 85,
+      "specScore": 82,
+      "priceFairness": 100,
+      "ratingScore": 90,
+      "trustScore": 60,
+      "warrantyScore": 73
+    },
+    "integrityScore": 60,
+    "flaggedReviewsCount": 4
+  },
+  {
+    "id": "oneplus-13r",
+    "name": "OnePlus 13R (12GB / 256GB)",
+    "brand": "OnePlus",
+    "category": "smartphone",
+    "priceInr": 42999,
+    "originalPriceInr": 44999,
+    "avgRating": 4.6,
+    "reviewCount": 2650,
+    "warrantyMonths": 12,
+    "releaseYear": 2026,
+    "imageKey": "flagship_phone",
+    "tagline": "Flat LTPO flagship killer with telephoto zoom and class-leading 6000mAh battery.",
+    "specs": {
+      "processor": "Snapdragon 8 Gen 3",
+      "processorTier": 9.3,
+      "ramGb": 12,
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "displaySizeIn": 6.78,
+      "displaySpec": "1.5K LTPO 4.1 AMOLED 4500 nits",
+      "refreshRateHz": 120,
+      "batterySpec": "6000 mAh, 80W SUPERVOOC",
+      "batteryHoursEst": 19.5,
+      "weightKg": 0.206,
+      "cameraOrGpu": "50MP Main + 50MP 2x Tele + 8MP UW",
+      "os": "OxygenOS (Android)",
+      "buildMaterial": "Gorilla Glass 7i & aluminum frame",
+      "connectivity": "5G, Wi-Fi 7, NFC, IP65, Alert Slider",
+      "useCaseTags": [
+        "performance",
+        "battery",
+        "gaming",
+        "camera",
+        "everyday"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 44999,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 44999,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 44699,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 44399,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 44799,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 42999,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 89,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 89,
+      "specScore": 83,
+      "priceFairness": 100,
+      "ratingScore": 92,
+      "trustScore": 84,
+      "warrantyScore": 73
+    },
+    "integrityScore": 84,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "google-pixel-8a",
+    "name": "Google Pixel 8a (8GB / 128GB)",
+    "brand": "Google",
+    "category": "smartphone",
+    "priceInr": 39999,
+    "originalPriceInr": 52999,
+    "avgRating": 4.4,
+    "reviewCount": 1580,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "camera_phone",
+    "tagline": "Point-and-shoot computational photography king in a compact 6.1-inch body.",
+    "specs": {
+      "processor": "Google Tensor G3",
+      "processorTier": 7.7,
+      "ramGb": 8,
+      "storageGb": 128,
+      "storageType": "UFS 3.1",
+      "displaySizeIn": 6.1,
+      "displaySpec": "Actua OLED 2000 nits peak",
+      "refreshRateHz": 120,
+      "batterySpec": "4492 mAh, Wireless Charging",
+      "batteryHoursEst": 13.5,
+      "weightKg": 0.188,
+      "cameraOrGpu": "64MP Main + 13MP UW (Pixel HDR+)",
+      "os": "Pixel UI (7 yrs updates)",
+      "buildMaterial": "Matte composite & aluminum, IP67",
+      "connectivity": "5G, Wi-Fi 6E, eSIM, NFC",
+      "useCaseTags": [
+        "camera",
+        "portability",
+        "everyday",
+        "software"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 52999,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 52199,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 50999,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 48999,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 51899,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 39999,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 80,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 80,
+      "specScore": 64,
+      "priceFairness": 85,
+      "ratingScore": 88,
+      "trustScore": 97,
+      "warrantyScore": 73
+    },
+    "integrityScore": 97,
+    "flaggedReviewsCount": 0
+  },
+  {
+    "id": "vivo-x200",
+    "name": "Vivo X200 5G (ZEISS Optics)",
+    "brand": "Vivo",
+    "category": "smartphone",
+    "priceInr": 65999,
+    "originalPriceInr": 69999,
+    "avgRating": 4.6,
+    "reviewCount": 940,
+    "warrantyMonths": 12,
+    "releaseYear": 2026,
+    "imageKey": "camera_phone",
+    "tagline": "Standout ZEISS telephoto portraits with silicon-carbon 5800mAh endurance.",
+    "specs": {
+      "processor": "MediaTek Dimensity 9400",
+      "processorTier": 9.7,
+      "ramGb": 12,
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "displaySizeIn": 6.67,
+      "displaySpec": "1.5K ZEISS Master Color AMOLED",
+      "refreshRateHz": 120,
+      "batterySpec": "5800 mAh, 90W FlashCharge",
+      "batteryHoursEst": 19,
+      "weightKg": 0.197,
+      "cameraOrGpu": "Triple 50MP ZEISS (3x Periscope)",
+      "os": "Funtouch OS (Android)",
+      "buildMaterial": "Glass & brushed aluminum, IP68/69",
+      "connectivity": "5G, Wi-Fi 7, NFC, IR Blaster",
+      "useCaseTags": [
+        "camera",
+        "battery",
+        "performance",
+        "creator",
+        "premium"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 69899,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 69599,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 69299,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 68699,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 69699,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 65999,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 84,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 84,
+      "specScore": 85,
+      "priceFairness": 94,
+      "ratingScore": 92,
+      "trustScore": 60,
+      "warrantyScore": 73
+    },
+    "integrityScore": 60,
+    "flaggedReviewsCount": 4
+  },
+  {
+    "id": "apple-iphone-16",
+    "name": "Apple iPhone 16 (128GB)",
+    "brand": "Apple",
+    "category": "smartphone",
+    "priceInr": 72900,
+    "originalPriceInr": 79900,
+    "avgRating": 4.7,
+    "reviewCount": 3890,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "flagship_phone",
+    "tagline": "Best-in-class video capture, compact ergonomics, and long resale value.",
+    "specs": {
+      "processor": "Apple A18",
+      "processorTier": 9.6,
+      "ramGb": 8,
+      "storageGb": 128,
+      "storageType": "NVMe Flash",
+      "displaySizeIn": 6.1,
+      "displaySpec": "Super Retina XDR OLED 2000 nits",
+      "refreshRateHz": 60,
+      "batterySpec": "3561 mAh, MagSafe 25W",
+      "batteryHoursEst": 16,
+      "weightKg": 0.17,
+      "cameraOrGpu": "48MP Fusion + 12MP UW (4K60 DV)",
+      "os": "iOS",
+      "buildMaterial": "Ceramic Shield & aerospace aluminum",
+      "connectivity": "5G, Wi-Fi 7, USB-C, IP68, MagSafe",
+      "useCaseTags": [
+        "camera",
+        "creator",
+        "portability",
+        "performance",
+        "premium",
+        "everyday"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 79899,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 79599,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 79099,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 78199,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 79299,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 72900,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 77,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 77,
+      "specScore": 69,
+      "priceFairness": 71,
+      "ratingScore": 94,
+      "trustScore": 84,
+      "warrantyScore": 73
+    },
+    "integrityScore": 84,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "samsung-galaxy-s25",
+    "name": "Samsung Galaxy S25 (12GB / 256GB)",
+    "brand": "Samsung",
+    "category": "smartphone",
+    "priceInr": 80999,
+    "originalPriceInr": 84999,
+    "avgRating": 4.7,
+    "reviewCount": 1820,
+    "warrantyMonths": 12,
+    "releaseYear": 2026,
+    "imageKey": "camera_phone",
+    "tagline": "Featherlight Snapdragon 8 Elite flagship with 7-year Android update promise.",
+    "specs": {
+      "processor": "Snapdragon 8 Elite",
+      "processorTier": 9.9,
+      "ramGb": 12,
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "displaySizeIn": 6.2,
+      "displaySpec": "Dynamic AMOLED 2X LTPO 2600 nits",
+      "refreshRateHz": 120,
+      "batterySpec": "4000 mAh, 25W + Wireless",
+      "batteryHoursEst": 15,
+      "weightKg": 0.162,
+      "cameraOrGpu": "50MP Main + 10MP 3x Tele + 12MP UW",
+      "os": "One UI (7 yrs updates)",
+      "buildMaterial": "Gorilla Glass Victus 2 & Armor Aluminum",
+      "connectivity": "5G, Wi-Fi 7, UWB, IP68, eSIM",
+      "useCaseTags": [
+        "performance",
+        "portability",
+        "camera",
+        "premium",
+        "office"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 84999,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 84699,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 84399,
+        "source": "Festive Sale"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 83999,
+        "source": "Diwali Offer"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 84699,
+        "source": "Retail Average"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 80999,
+        "source": "Current Price"
+      }
+    ],
+    "valueScore": 84,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 84,
+      "specScore": 82,
+      "priceFairness": 82,
+      "ratingScore": 94,
+      "trustScore": 84,
+      "warrantyScore": 73
+    },
+    "integrityScore": 84,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "hp-15s-ryzen-3",
+    "name": "HP 15s (Ryzen 3 7320U)",
+    "brand": "HP",
+    "category": "laptop",
+    "priceInr": 32990,
+    "originalPriceInr": 41990,
+    "avgRating": 4,
+    "reviewCount": 1560,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "student",
+    "tagline": "Affordable starter laptop with SSD boot speed for docs, classes, and web browsing.",
+    "specs": {
+      "processor": "AMD Ryzen 3 7320U",
+      "processorTier": 4.4,
+      "ramGb": 8,
+      "storageGb": 512,
+      "storageType": "NVMe SSD",
+      "displaySizeIn": 15.6,
+      "displaySpec": "FHD Micro-Edge Anti-Glare",
+      "refreshRateHz": 60,
+      "batterySpec": "41 Wh Fast Charge",
+      "batteryHoursEst": 7.5,
+      "weightKg": 1.69,
+      "cameraOrGpu": "AMD Radeon 610M",
+      "os": "Windows 11 Home",
+      "buildMaterial": "Matte silver polycarbonate",
+      "connectivity": "Wi-Fi 6, Bluetooth 5.3, USB-C, HDMI",
+      "useCaseTags": [
+        "student",
+        "budget",
+        "office",
+        "everyday"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 41799,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 41599,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 40399,
+        "source": "Festive Offer"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 39699,
+        "source": "Diwali Sale"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 41699,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 32990,
+        "source": "Curated Snapshot"
+      }
+    ],
+    "valueScore": 62,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 62,
+      "specScore": 41,
+      "priceFairness": 75,
+      "ratingScore": 80,
+      "trustScore": 52,
+      "warrantyScore": 73
+    },
+    "integrityScore": 52,
+    "flaggedReviewsCount": 3
+  },
+  {
+    "id": "samsung-galaxy-book4-i5",
+    "name": "Samsung Galaxy Book4 (Core 5)",
+    "brand": "Samsung",
+    "category": "laptop",
+    "priceInr": 61990,
+    "originalPriceInr": 74990,
+    "avgRating": 4.4,
+    "reviewCount": 820,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "ultrabook",
+    "tagline": "Slim full-metal Windows ultrabook with seamless Galaxy phone sync and ports.",
+    "specs": {
+      "processor": "Intel Core 5 120U",
+      "processorTier": 6.9,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageType": "PCIe Gen4 SSD",
+      "displaySizeIn": 15.6,
+      "displaySpec": "FHD IPS Anti-Glare 300 nits",
+      "refreshRateHz": 60,
+      "batterySpec": "54 Wh (USB-C)",
+      "batteryHoursEst": 10,
+      "weightKg": 1.55,
+      "cameraOrGpu": "Intel Graphics",
+      "os": "Windows 11 Home",
+      "buildMaterial": "Full aluminum chassis",
+      "connectivity": "Wi-Fi 6, USB-C x2, Ethernet, HDMI, microSD",
+      "useCaseTags": [
+        "office",
+        "student",
+        "coding",
+        "portability",
+        "battery"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 74990,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 74299,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 72699,
+        "source": "Festive Offer"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 71699,
+        "source": "Diwali Sale"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 73999,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 61990,
+        "source": "Curated Snapshot"
+      }
+    ],
+    "valueScore": 75,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 75,
+      "specScore": 58,
+      "priceFairness": 83,
+      "ratingScore": 88,
+      "trustScore": 77,
+      "warrantyScore": 73
+    },
+    "integrityScore": 77,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "asus-zenbook-14-oled",
+    "name": "ASUS Zenbook 14 OLED (Ultra 7)",
+    "brand": "ASUS",
+    "category": "laptop",
+    "priceInr": 99990,
+    "originalPriceInr": 118990,
+    "avgRating": 4.6,
+    "reviewCount": 740,
+    "warrantyMonths": 12,
+    "releaseYear": 2026,
+    "imageKey": "ultrabook",
+    "tagline": "Featherlight 1.2kg all-metal OLED ultrabook built for travel and long coding days.",
+    "specs": {
+      "processor": "Intel Core Ultra 7 155H",
+      "processorTier": 8.8,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageType": "PCIe Gen4 SSD",
+      "displaySizeIn": 14,
+      "displaySpec": "3K Lumina OLED 600 nits",
+      "refreshRateHz": 120,
+      "batterySpec": "75 Wh",
+      "batteryHoursEst": 13,
+      "weightKg": 1.2,
+      "cameraOrGpu": "Intel Arc Graphics",
+      "os": "Windows 11 Home",
+      "buildMaterial": "CNC aluminum alloy",
+      "connectivity": "Wi-Fi 6E, Thunderbolt 4 x2, HDMI 2.1, USB-A",
+      "useCaseTags": [
+        "portability",
+        "battery",
+        "coding",
+        "creator",
+        "display",
+        "premium"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 118990,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 117899,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 115599,
+        "source": "Festive Offer"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 114399,
+        "source": "Diwali Sale"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 117899,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 99990,
+        "source": "Curated Snapshot"
+      }
+    ],
+    "valueScore": 85,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 85,
+      "specScore": 80,
+      "priceFairness": 93,
+      "ratingScore": 92,
+      "trustScore": 77,
+      "warrantyScore": 73
+    },
+    "integrityScore": 77,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "lenovo-yoga-slim-7i",
+    "name": "Lenovo Yoga Slim 7i (Core Ultra 5)",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "priceInr": 86990,
+    "originalPriceInr": 102990,
+    "avgRating": 4.5,
+    "reviewCount": 610,
+    "warrantyMonths": 24,
+    "releaseYear": 2026,
+    "imageKey": "student",
+    "tagline": "Balanced creator and productivity laptop with quad speakers and 2-year warranty.",
+    "specs": {
+      "processor": "Intel Core Ultra 5 125H",
+      "processorTier": 7.9,
+      "ramGb": 16,
+      "storageGb": 1024,
+      "storageType": "PCIe Gen4 SSD",
+      "displaySizeIn": 14,
+      "displaySpec": "WUXGA OLED 400 nits",
+      "refreshRateHz": 60,
+      "batterySpec": "65 Wh Rapid Charge",
+      "batteryHoursEst": 12,
+      "weightKg": 1.39,
+      "cameraOrGpu": "Intel Arc Graphics",
+      "os": "Windows 11 Home",
+      "buildMaterial": "Anodized comfort-edge aluminum",
+      "connectivity": "Wi-Fi 6E, Thunderbolt 4 x2, HDMI 2.1",
+      "useCaseTags": [
+        "creator",
+        "coding",
+        "portability",
+        "battery",
+        "office",
+        "display"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 102799,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 101899,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 100099,
+        "source": "Festive Offer"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 99299,
+        "source": "Diwali Sale"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 102399,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 86990,
+        "source": "Curated Snapshot"
+      }
+    ],
+    "valueScore": 78,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 78,
+      "specScore": 71,
+      "priceFairness": 88,
+      "ratingScore": 90,
+      "trustScore": 52,
+      "warrantyScore": 87
+    },
+    "integrityScore": 52,
+    "flaggedReviewsCount": 3
+  },
+  {
+    "id": "dell-g15-rtx3050",
+    "name": "Dell G15 5530 (RTX 3050)",
+    "brand": "Dell",
+    "category": "laptop",
+    "priceInr": 68990,
+    "originalPriceInr": 82990,
+    "avgRating": 4.2,
+    "reviewCount": 1320,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "gaming",
+    "tagline": "Sturdy entry-to-mid gaming machine with reliable Dell on-site India warranty.",
+    "specs": {
+      "processor": "Intel Core i5-13450HX",
+      "processorTier": 7.8,
+      "ramGb": 16,
+      "storageGb": 512,
+      "storageType": "PCIe Gen4 SSD",
+      "displaySizeIn": 15.6,
+      "displaySpec": "FHD WVA 250 nits",
+      "refreshRateHz": 120,
+      "batterySpec": "56 Wh",
+      "batteryHoursEst": 4.3,
+      "weightKg": 2.65,
+      "cameraOrGpu": "NVIDIA RTX 3050 6GB",
+      "os": "Windows 11 Home",
+      "buildMaterial": "Reinforced gaming chassis",
+      "connectivity": "Wi-Fi 6, Ethernet, USB-C DP, HDMI 2.1",
+      "useCaseTags": [
+        "gaming",
+        "coding",
+        "student",
+        "performance"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 82599,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 81899,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 80499,
+        "source": "Festive Offer"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 78899,
+        "source": "Diwali Sale"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 81699,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 68990,
+        "source": "Curated Snapshot"
+      }
+    ],
+    "valueScore": 75,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 75,
+      "specScore": 60,
+      "priceFairness": 83,
+      "ratingScore": 84,
+      "trustScore": 77,
+      "warrantyScore": 73
+    },
+    "integrityScore": 77,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "lenovo-legion-slim-5-rtx4070",
+    "name": "Lenovo Legion Slim 5 (RTX 4070)",
+    "brand": "Lenovo",
+    "category": "laptop",
+    "priceInr": 179990,
+    "originalPriceInr": 199990,
+    "avgRating": 4.7,
+    "reviewCount": 410,
+    "warrantyMonths": 24,
+    "releaseYear": 2026,
+    "imageKey": "gaming",
+    "tagline": "Workstation-grade RTX 4070 laptop for local LLMs, 3D rendering, and QHD gaming.",
+    "specs": {
+      "processor": "AMD Ryzen 7 8845HS",
+      "processorTier": 9.7,
+      "ramGb": 32,
+      "storageGb": 1024,
+      "storageType": "PCIe Gen4 SSD",
+      "displaySizeIn": 16,
+      "displaySpec": "WQXGA IPS 100% sRGB 500 nits",
+      "refreshRateHz": 165,
+      "batterySpec": "80 Wh Super Rapid Charge",
+      "batteryHoursEst": 7.2,
+      "weightKg": 2.1,
+      "cameraOrGpu": "NVIDIA RTX 4070 8GB",
+      "os": "Windows 11 Home",
+      "buildMaterial": "Aluminum top, magnesium thermal frame",
+      "connectivity": "Wi-Fi 6E, USB-C PD 140W, Ethernet, HDMI 2.1, SD",
+      "useCaseTags": [
+        "gaming",
+        "ml-ai",
+        "creator",
+        "performance",
+        "premium"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 199990,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 199599,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 196399,
+        "source": "Festive Offer"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 194399,
+        "source": "Diwali Sale"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 198599,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 179990,
+        "source": "Curated Snapshot"
+      }
+    ],
+    "valueScore": 84,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 84,
+      "specScore": 90,
+      "priceFairness": 74,
+      "ratingScore": 94,
+      "trustScore": 77,
+      "warrantyScore": 87
+    },
+    "integrityScore": 77,
+    "flaggedReviewsCount": 1
+  },
+  {
+    "id": "redmi-14c-5g",
+    "name": "Redmi 14C 5G (6GB / 128GB)",
+    "brand": "Xiaomi",
+    "category": "smartphone",
+    "priceInr": 11999,
+    "originalPriceInr": 13999,
+    "avgRating": 4,
+    "reviewCount": 2840,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "vector",
+    "tagline": "Reliable entry-level 5G smartphone with large 120Hz display and all-day battery.",
+    "specs": {
+      "processor": "Snapdragon 4 Gen 2",
+      "processorTier": 4.3,
+      "ramGb": 6,
+      "storageGb": 128,
+      "storageType": "UFS 2.2",
+      "displaySizeIn": 6.88,
+      "displaySpec": "HD+ IPS LCD 120Hz",
+      "refreshRateHz": 120,
+      "batterySpec": "5160 mAh, 18W wired",
+      "batteryHoursEst": 17,
+      "weightKg": 0.205,
+      "cameraOrGpu": "50MP Main Rear",
+      "os": "HyperOS (Android)",
+      "buildMaterial": "Glass back / IP52",
+      "connectivity": "5G, 3.5mm jack, microSD, USB-C",
+      "useCaseTags": [
+        "budget",
+        "everyday",
+        "student",
+        "battery"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 13999,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 13899,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 13599,
+        "source": "Festive Offer"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 13499,
+        "source": "Diwali Sale"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 13899,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 11999,
+        "source": "Curated Snapshot"
+      }
+    ],
+    "valueScore": 71,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 71,
+      "specScore": 51,
+      "priceFairness": 86,
+      "ratingScore": 80,
+      "trustScore": 67,
+      "warrantyScore": 73
+    },
+    "integrityScore": 67,
+    "flaggedReviewsCount": 2
+  },
+  {
+    "id": "moto-g85-5g",
+    "name": "Motorola G85 5G (8GB / 128GB)",
+    "brand": "Motorola",
+    "category": "smartphone",
+    "priceInr": 17999,
+    "originalPriceInr": 20999,
+    "avgRating": 4.3,
+    "reviewCount": 3190,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "camera_phone",
+    "tagline": "Clean curved pOLED display, OIS Sony camera, and lightweight build under ₹18k.",
+    "specs": {
+      "processor": "Snapdragon 6s Gen 3",
+      "processorTier": 5.7,
+      "ramGb": 8,
+      "storageGb": 128,
+      "storageType": "UFS 2.2",
+      "displaySizeIn": 6.67,
+      "displaySpec": "3D Curved pOLED 1600 nits",
+      "refreshRateHz": 120,
+      "batterySpec": "5000 mAh, 33W TurboPower",
+      "batteryHoursEst": 16,
+      "weightKg": 0.172,
+      "cameraOrGpu": "50MP Sony LYT-600 OIS + 8MP UW",
+      "os": "Hello UI (Clean Android)",
+      "buildMaterial": "Vegan leather finish",
+      "connectivity": "5G, Dolby Atmos, Wi-Fi 5, Bluetooth 5.1",
+      "useCaseTags": [
+        "budget",
+        "everyday",
+        "display",
+        "portability",
+        "student"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 20899,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 20899,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 20499,
+        "source": "Festive Offer"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 20199,
+        "source": "Diwali Sale"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 20899,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 17999,
+        "source": "Curated Snapshot"
+      }
+    ],
+    "valueScore": 80,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 80,
+      "specScore": 58,
+      "priceFairness": 91,
+      "ratingScore": 86,
+      "trustScore": 97,
+      "warrantyScore": 73
+    },
+    "integrityScore": 97,
+    "flaggedReviewsCount": 0
+  },
+  {
+    "id": "samsung-galaxy-m35",
+    "name": "Samsung Galaxy M35 5G",
+    "brand": "Samsung",
+    "category": "smartphone",
+    "priceInr": 19999,
+    "originalPriceInr": 24999,
+    "avgRating": 4.2,
+    "reviewCount": 2560,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "vector",
+    "tagline": "Two-day 6000mAh endurance with Samsung Knox and 4 years of Android updates.",
+    "specs": {
+      "processor": "Exynos 1380",
+      "processorTier": 6.2,
+      "ramGb": 8,
+      "storageGb": 128,
+      "storageType": "UFS 2.2",
+      "displaySizeIn": 6.6,
+      "displaySpec": "FHD+ Super AMOLED 120Hz",
+      "refreshRateHz": 120,
+      "batterySpec": "6000 mAh, 25W wired",
+      "batteryHoursEst": 19.5,
+      "weightKg": 0.222,
+      "cameraOrGpu": "50MP OIS + 8MP UW + 2MP Macro",
+      "os": "One UI (4 yrs OS updates)",
+      "buildMaterial": "Gorilla Glass Victus+ front",
+      "connectivity": "5G, Wi-Fi 6, NFC, microSD",
+      "useCaseTags": [
+        "battery",
+        "budget",
+        "everyday",
+        "student"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 24999,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 24699,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 24099,
+        "source": "Festive Offer"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 23699,
+        "source": "Diwali Sale"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 24599,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 19999,
+        "source": "Curated Snapshot"
+      }
+    ],
+    "valueScore": 82,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 82,
+      "specScore": 63,
+      "priceFairness": 95,
+      "ratingScore": 84,
+      "trustScore": 97,
+      "warrantyScore": 73
+    },
+    "integrityScore": 97,
+    "flaggedReviewsCount": 0
+  },
+  {
+    "id": "realme-gt-6t",
+    "name": "Realme GT 6T (12GB / 256GB)",
+    "brand": "Realme",
+    "category": "smartphone",
+    "priceInr": 30999,
+    "originalPriceInr": 35999,
+    "avgRating": 4.5,
+    "reviewCount": 1840,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "flagship_phone",
+    "tagline": "Bright LTPO AMOLED, 120W fast charging, and near-flagship gaming speed.",
+    "specs": {
+      "processor": "Snapdragon 7+ Gen 3",
+      "processorTier": 8.2,
+      "ramGb": 12,
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "displaySizeIn": 6.78,
+      "displaySpec": "1.5K LTPO AMOLED 120Hz",
+      "refreshRateHz": 120,
+      "batterySpec": "5500 mAh, 120W SuperVOOC",
+      "batteryHoursEst": 18,
+      "weightKg": 0.191,
+      "cameraOrGpu": "50MP Sony LYT-600 OIS + 8MP UW",
+      "os": "Realme UI (Android)",
+      "buildMaterial": "Gorilla Glass Victus 2, IP65",
+      "connectivity": "5G, Wi-Fi 6, IR Blaster, NFC",
+      "useCaseTags": [
+        "gaming",
+        "performance",
+        "battery",
+        "display"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 35999,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 35699,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 35099,
+        "source": "Festive Offer"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 34799,
+        "source": "Diwali Sale"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 35699,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 30999,
+        "source": "Curated Snapshot"
+      }
+    ],
+    "valueScore": 85,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 85,
+      "specScore": 78,
+      "priceFairness": 100,
+      "ratingScore": 90,
+      "trustScore": 67,
+      "warrantyScore": 73
+    },
+    "integrityScore": 67,
+    "flaggedReviewsCount": 2
+  },
+  {
+    "id": "xiaomi-14-civi",
+    "name": "Xiaomi 14 Civi (Leica Optics)",
+    "brand": "Xiaomi",
+    "category": "smartphone",
+    "priceInr": 42999,
+    "originalPriceInr": 49999,
+    "avgRating": 4.4,
+    "reviewCount": 1120,
+    "warrantyMonths": 12,
+    "releaseYear": 2025,
+    "imageKey": "camera_phone",
+    "tagline": "Ultra-slim Leica portrait flagship with dual 32MP front cameras for creators.",
+    "specs": {
+      "processor": "Snapdragon 8s Gen 3",
+      "processorTier": 8.7,
+      "ramGb": 12,
+      "storageGb": 256,
+      "storageType": "UFS 4.0",
+      "displaySizeIn": 6.55,
+      "displaySpec": "1.5K Quad-Curved AMOLED 3000 nits",
+      "refreshRateHz": 120,
+      "batterySpec": "4700 mAh, 67W Turbo",
+      "batteryHoursEst": 14.5,
+      "weightKg": 0.177,
+      "cameraOrGpu": "50MP Leica + 50MP 2x Tele + Dual 32MP Selfie",
+      "os": "HyperOS (Android)",
+      "buildMaterial": "Gorilla Glass Victus 2 & metal frame",
+      "connectivity": "5G, Wi-Fi 6, NFC, IR Blaster",
+      "useCaseTags": [
+        "camera",
+        "creator",
+        "portability",
+        "display",
+        "performance"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 49899,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 49499,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 48699,
+        "source": "Festive Offer"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 48399,
+        "source": "Diwali Sale"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 49699,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 42999,
+        "source": "Curated Snapshot"
+      }
+    ],
+    "valueScore": 88,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 88,
+      "specScore": 77,
+      "priceFairness": 98,
+      "ratingScore": 88,
+      "trustScore": 97,
+      "warrantyScore": 73
+    },
+    "integrityScore": 97,
+    "flaggedReviewsCount": 0
+  },
+  {
+    "id": "google-pixel-9-pro",
+    "name": "Google Pixel 9 Pro (16GB / 256GB)",
+    "brand": "Google",
+    "category": "smartphone",
+    "priceInr": 109999,
+    "originalPriceInr": 119999,
+    "avgRating": 4.7,
+    "reviewCount": 790,
+    "warrantyMonths": 12,
+    "releaseYear": 2026,
+    "imageKey": "flagship_phone",
+    "tagline": "Compact pro photography flagship with 5x periscope zoom and 7 years of updates.",
+    "specs": {
+      "processor": "Google Tensor G4",
+      "processorTier": 8.9,
+      "ramGb": 16,
+      "storageGb": 256,
+      "storageType": "UFS 3.1",
+      "displaySizeIn": 6.3,
+      "displaySpec": "Super Actua LTPO OLED 3000 nits",
+      "refreshRateHz": 120,
+      "batterySpec": "4700 mAh, Wireless + Fast Charge",
+      "batteryHoursEst": 16,
+      "weightKg": 0.199,
+      "cameraOrGpu": "50MP Main + 48MP 5x Tele + 48MP UW",
+      "os": "Pixel UI (7 yrs updates)",
+      "buildMaterial": "Matte glass & polished aluminum, IP68",
+      "connectivity": "5G, Wi-Fi 7, UWB, eSIM, NFC",
+      "useCaseTags": [
+        "camera",
+        "creator",
+        "portability",
+        "premium",
+        "display",
+        "office"
+      ]
+    },
+    "priceHistory": [
+      {
+        "date": "Jul 2026",
+        "priceInr": 119699,
+        "source": "Launch MSRP"
+      },
+      {
+        "date": "Aug 2026",
+        "priceInr": 119199,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Sep 2026",
+        "priceInr": 118199,
+        "source": "Festive Offer"
+      },
+      {
+        "date": "Oct 2026",
+        "priceInr": 117099,
+        "source": "Diwali Sale"
+      },
+      {
+        "date": "Nov 2026",
+        "priceInr": 119099,
+        "source": "Retail Snapshot"
+      },
+      {
+        "date": "Dec 2026",
+        "priceInr": 109999,
+        "source": "Curated Snapshot"
+      }
+    ],
+    "valueScore": 82,
+    "dataSource": "Curated catalog snapshot",
+    "lastUpdated": "2026-12-21",
+    "valueBreakdown": {
+      "overall": 82,
+      "specScore": 83,
+      "priceFairness": 66,
+      "ratingScore": 94,
+      "trustScore": 97,
+      "warrantyScore": 73
+    },
+    "integrityScore": 97,
+    "flaggedReviewsCount": 0
+  }
+]

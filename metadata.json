@@ -1,0 +1,6 @@
+{
+  "name": "SmartBuy AI",
+  "description": "Intelligent laptop and smartphone purchase advisor for India (INR) with grounded specs, review integrity analysis, and personalized recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

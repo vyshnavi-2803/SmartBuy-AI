@@ -1,0 +1,205 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private authenticated buyer preferences stored under users/{userId}. No third-party read access.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID matching the document path ID."
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "User display name."
+        },
+        "preferredBudgetMax": {
+          "type": "number",
+          "description": "Optional preferred max budget in INR."
+        },
+        "primaryUse": {
+          "type": "string",
+          "maxLength": 60,
+          "description": "Optional primary intended usage category."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last update timestamp."
+        }
+      },
+      "required": ["uid", "displayName", "createdAt", "updatedAt"]
+    },
+    "WishlistItem": {
+      "title": "WishlistItem",
+      "description": "Product saved to a user's personal wishlist.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Owner Firebase Auth UID."
+        },
+        "productId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Catalog product slug/ID."
+        },
+        "productName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Display name of the saved product."
+        },
+        "brand": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60,
+          "description": "Product brand."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["laptop", "smartphone"],
+          "description": "Product category."
+        },
+        "priceInr": {
+          "type": "number",
+          "description": "Saved price in INR."
+        },
+        "valueScore": {
+          "type": "number",
+          "description": "Computed product value score (0-100)."
+        },
+        "addedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when added to wishlist."
+        }
+      },
+      "required": ["userId", "productId", "productName", "brand", "category", "priceInr", "valueScore", "addedAt"]
+    },
+    "ChatSession": {
+      "title": "ChatSession",
+      "description": "A saved multi-turn SmartBuy AI advisor conversation with remembered requirement context.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Owner Firebase Auth UID."
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "description": "Short descriptive session title."
+        },
+        "contextSummary": {
+          "type": "string",
+          "maxLength": 240,
+          "description": "Compact readable summary of extracted requirements."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["all", "laptop", "smartphone"],
+          "description": "Current active category filter in memory."
+        },
+        "budgetMax": {
+          "type": "number",
+          "description": "Remembered max budget in INR (0 when unspecified)."
+        },
+        "messageCount": {
+          "type": "number",
+          "description": "Number of persisted messages in this session."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last activity timestamp."
+        }
+      },
+      "required": ["userId", "title", "contextSummary", "category", "budgetMax", "messageCount", "createdAt", "updatedAt"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "An individual message within a saved ChatSession.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Owner Firebase Auth UID."
+        },
+        "sessionId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Parent session document ID."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["user", "assistant"],
+          "description": "Message author role."
+        },
+        "content": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000,
+          "description": "Plain text / markdown message content."
+        },
+        "recommendedIds": {
+          "type": "array",
+          "description": "Up to 6 referenced catalog product IDs."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        }
+      },
+      "required": ["userId", "sessionId", "role", "content", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private buyer profile and shopping preferences scoped strictly to the owning user."
+    },
+    "/users/{userId}/wishlist/{productId}": {
+      "schema": { "$ref": "#/entities/WishlistItem" },
+      "description": "User's saved catalog items for comparison and price tracking."
+    },
+    "/users/{userId}/chatSessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/ChatSession" },
+      "description": "Saved multi-turn advisor sessions owned by the user."
+    },
+    "/users/{userId}/chatSessions/{sessionId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessage" },
+      "description": "Individual turns belonging to a user's ChatSession."
+    }
+  }
+}
