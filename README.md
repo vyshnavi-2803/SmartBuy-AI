@@ -71,7 +71,7 @@ SmartBuy AI is a full-stack **React + Vite + Express + TypeScript + Firebase** w
 
 ### Prerequisites
 
-- **Node.js 22+** (recommended; matches CI)
+- **Node.js 24+** (recommended; matches CI and Firebase 13 engine requirements)
 - **npm**
 
 ### Local Setup
